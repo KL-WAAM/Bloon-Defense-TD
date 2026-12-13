@@ -1,5 +1,27 @@
-# Object file
-*.o
+# Python virtual environments
+.venv/
+venv/
+env/
 
-# Ada Library Information
-*.ali
+# Python generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE/editor settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
