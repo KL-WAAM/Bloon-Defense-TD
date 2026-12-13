@@ -73,7 +73,7 @@ Stop the server with `Ctrl+C`.
 
 ```text
 Bloon-Defense-TD/
-├── screenshots/
+├── outputs.zip/
 ├── app.py
 ├── supporting Python modules used by app.py
 ├── requirements.txt
