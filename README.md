@@ -86,10 +86,10 @@ Include supporting Python modules that are part of the working application. Do n
 
 ## Screenshots
 
-Place your screenshots in the `screenshots/` folder. You can display one in this README with:
+Place your screenshots in the `outputs.zip/` folder. You can display one in this README with:
 
 ```markdown
-![Game dashboard](screenshots/dashboard.png)
+![Game dashboard](outputs.zip/dashboard.png)
 ```
 
 ## Report
